@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Workshop</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f2f5fa;
+        }
+
+        header {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #2471a3;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+        }
+
+        .home {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .home h2 {
+            color: #142d4e;
+            font-size: 35px;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        button {
+            background-color: #2471a3;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>WELCOME TO IT WORKSHOP</h1>
+    <p>Learn | Practice | Create</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Courses</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="home">
+    <h2>Welcome to IT Workshop</h2>
+    <p>Explore the world of Information Technology.</p>
+    <p>Learn HTML, CSS, Programming and Web Development.</p>
+    <button>Get Started</button>
+</div>
+
+<footer>
+    <p>© 2026 IT Workshop | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
